@@ -1,0 +1,56 @@
+{
+  "username": "Nadzz677",
+  "displayName": "Nadzz67",
+  "pronouns": "he/him",
+  "bio": "small passionate person working on fun & random projects. Connect with me by Linkedin link below!",
+  "email": "nadzhaa254@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/muhammad-nadzha-071955365",
+  "linkedinLabel": "linkedin",
+  "footerTag": "nadzz677 · retro readme",
+  "fallbackStats": {
+    "commits": 218,
+    "pullRequests": 1,
+    "stars": 6,
+    "bestStreakDays": 7,
+    "followers": 1,
+    "publicRepos": 14
+  },
+  "pinnedRepos": [
+    {
+      "name": "SubRadar",
+      "description": "Private Android app to track subscriptions & catch free trials before they charge you.",
+      "language": "TypeScript",
+      "icon": "radar"
+    },
+    {
+      "name": "Splitfair",
+      "description": "Clean bill-splitting app built for fair and effortless group expenses.",
+      "language": "TypeScript",
+      "icon": "split"
+    },
+    {
+      "name": "BurnerQR-Studio",
+      "description": "Offline-first PWA for private Wi-Fi, burner link & vCard 3.0 QR codes.",
+      "language": "Svelte",
+      "icon": "qr"
+    },
+    {
+      "name": "EXIF-Stripper",
+      "description": "Zero-upload EXIF & metadata stripper powered by Rust + WebAssembly.",
+      "language": "TypeScript",
+      "icon": "shield"
+    },
+    {
+      "name": "STOA",
+      "description": "Classical Stoicism companion app for daily reflection & canonical reading.",
+      "language": "TypeScript",
+      "icon": "column"
+    },
+    {
+      "name": "ive-fan-app",
+      "description": "Mobile-first fan archive & music-discovery experience dedicated to IVE.",
+      "language": "TypeScript",
+      "icon": "sparkle"
+    }
+  ]
+}

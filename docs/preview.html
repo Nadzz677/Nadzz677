@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nadzz677 — Retro GitHub Profile Preview</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 36px 20px 60px;
+      background: #0d1117;
+      color: #c9d1d9;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .readme-shell {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 28px 20px;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      background: #0d1117;
+    }
+    .stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .stack img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .grid {
+      width: 100%;
+      max-width: 860px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .grid a {
+      display: block;
+      transition: transform 0.16s ease;
+    }
+    .grid a:hover {
+      transform: translateY(-2px);
+    }
+    .meta {
+      margin-top: 8px;
+      font-size: 12px;
+      color: #8b949e;
+    }
+    .meta a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+    .meta a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="readme-shell">
+    <div class="stack">
+      <img src="../assets/hero.svg" width="860" alt="Nadzz67 retro pixel desk banner" />
+      <a href="https://www.linkedin.com/in/muhammad-nadzha-071955365">
+        <img src="../assets/about.svg" width="860" alt="About Nadzz67" />
+      </a>
+      <img src="../assets/stats.svg" width="860" alt="Nadzz67 GitHub stats" />
+      <section class="grid">
+        <a href="https://github.com/Nadzz677/SubRadar"><img src="../assets/repo-subradar.svg" width="420" alt="SubRadar" /></a>
+        <a href="https://github.com/Nadzz677/Splitfair"><img src="../assets/repo-splitfair.svg" width="420" alt="Splitfair" /></a>
+        <a href="https://github.com/Nadzz677/BurnerQR-Studio"><img src="../assets/repo-burnerqr-studio.svg" width="420" alt="BurnerQR-Studio" /></a>
+        <a href="https://github.com/Nadzz677/EXIF-Stripper"><img src="../assets/repo-exif-stripper.svg" width="420" alt="EXIF-Stripper" /></a>
+        <a href="https://github.com/Nadzz677/STOA"><img src="../assets/repo-stoa.svg" width="420" alt="STOA" /></a>
+        <a href="https://github.com/Nadzz677/ive-fan-app"><img src="../assets/repo-ive-fan-app.svg" width="420" alt="ive-fan-app" /></a>
+      </section>
+      <div class="meta">
+        <a href="https://www.linkedin.com/in/muhammad-nadzha-071955365">LinkedIn</a> ·
+        <a href="mailto:nadzhaa254@gmail.com">nadzhaa254@gmail.com</a> ·
+        auto-updated daily via GitHub Actions
+      </div>
+    </div>
+  </main>
+</body>
+</html>

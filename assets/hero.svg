@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" role="img" aria-label="Nadzz67 retro pixel desk banner">
+  <defs>
+    <clipPath id="hero-clip"><rect width="860" height="320" rx="14"/></clipPath>
+    <linearGradient id="lamp-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#facc15" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#facc15" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="screen-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d283a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <style>
+      @keyframes floatZ {
+        0%, 100% { transform: translateY(0px); opacity: 0.4; }
+        50% { transform: translateY(-6px); opacity: 1; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .sleep-z { animation: floatZ 2.6s ease-in-out infinite; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Night wall & wood floor -->
+    <rect width="860" height="252" fill="#0b1322"/>
+    <rect x="24" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="52" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="80" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="108" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="136" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="164" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="192" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="220" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="248" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="276" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="304" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="332" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="360" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="388" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="416" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="444" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="472" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="500" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="528" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="556" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="584" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="612" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="640" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="668" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="696" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="724" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="752" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="780" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="808" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect x="836" y="0" width="2" height="252" fill="#101c2f" opacity="0.7"/>
+    <rect y="246" width="860" height="8" fill="#1b1817"/>
+    <rect y="254" width="860" height="66" fill="#2c2017"/>
+    <rect x="0" y="256" width="860" height="2" fill="#1f1712" opacity="0.75"/>
+    <rect x="0" y="272" width="860" height="2" fill="#1f1712" opacity="0.75"/>
+    <rect x="0" y="288" width="860" height="2" fill="#1f1712" opacity="0.75"/>
+    <rect x="0" y="304" width="860" height="2" fill="#1f1712" opacity="0.75"/>
+
+    <!-- Window (left) -->
+    <rect x="64" y="64" width="166" height="106" fill="#3b2618"/>
+    <rect x="72" y="72" width="70" height="40" fill="#070c16"/>
+    <rect x="150" y="72" width="72" height="40" fill="#070c16"/>
+    <rect x="72" y="120" width="70" height="42" fill="#070c16"/>
+    <rect x="150" y="120" width="72" height="42" fill="#070c16"/>
+    <!-- Clouds & crescent moon -->
+    <rect x="86" y="88" width="24" height="8" fill="#334155"/>
+    <rect x="92" y="84" width="12" height="4" fill="#475569"/>
+    <rect x="166" y="128" width="28" height="8" fill="#334155"/>
+    <rect x="194" y="84" width="6" height="18" fill="#e2e8f0"/>
+    <rect x="194" y="96" width="14" height="6" fill="#e2e8f0"/>
+    <!-- Stars -->
+    <rect x="84" y="132" width="3" height="3" fill="#cbd5e1"/>
+    <rect x="122" y="84" width="3" height="3" fill="#f8fafc"/>
+    <rect x="130" y="140" width="3" height="3" fill="#94a3b8"/>
+    <rect x="162" y="86" width="3" height="3" fill="#94a3b8"/>
+    <rect x="206" y="136" width="3" height="3" fill="#f8fafc"/>
+    <!-- Window sill -->
+    <rect x="56" y="170" width="182" height="10" fill="#523320"/>
+
+    <!-- Framed Nameplate Sign -->
+    <rect x="336" y="24" width="204" height="44" fill="#e8e1d0" stroke="#1e293b" stroke-width="4"/>
+    <rect x="356" y="36" width="4" height="4" fill="#0f172a"/><rect x="372" y="36" width="4" height="4" fill="#0f172a"/><rect x="356" y="40" width="4" height="4" fill="#0f172a"/><rect x="360" y="40" width="4" height="4" fill="#0f172a"/><rect x="372" y="40" width="4" height="4" fill="#0f172a"/><rect x="356" y="44" width="4" height="4" fill="#0f172a"/><rect x="364" y="44" width="4" height="4" fill="#0f172a"/><rect x="372" y="44" width="4" height="4" fill="#0f172a"/><rect x="356" y="48" width="4" height="4" fill="#0f172a"/><rect x="368" y="48" width="4" height="4" fill="#0f172a"/><rect x="372" y="48" width="4" height="4" fill="#0f172a"/><rect x="356" y="52" width="4" height="4" fill="#0f172a"/><rect x="372" y="52" width="4" height="4" fill="#0f172a"/><rect x="384" y="36" width="4" height="4" fill="#0f172a"/><rect x="388" y="36" width="4" height="4" fill="#0f172a"/><rect x="392" y="36" width="4" height="4" fill="#0f172a"/><rect x="380" y="40" width="4" height="4" fill="#0f172a"/><rect x="396" y="40" width="4" height="4" fill="#0f172a"/><rect x="380" y="44" width="4" height="4" fill="#0f172a"/><rect x="384" y="44" width="4" height="4" fill="#0f172a"/><rect x="388" y="44" width="4" height="4" fill="#0f172a"/><rect x="392" y="44" width="4" height="4" fill="#0f172a"/><rect x="396" y="44" width="4" height="4" fill="#0f172a"/><rect x="380" y="48" width="4" height="4" fill="#0f172a"/><rect x="396" y="48" width="4" height="4" fill="#0f172a"/><rect x="380" y="52" width="4" height="4" fill="#0f172a"/><rect x="396" y="52" width="4" height="4" fill="#0f172a"/><rect x="404" y="36" width="4" height="4" fill="#0f172a"/><rect x="408" y="36" width="4" height="4" fill="#0f172a"/><rect x="412" y="36" width="4" height="4" fill="#0f172a"/><rect x="416" y="36" width="4" height="4" fill="#0f172a"/><rect x="404" y="40" width="4" height="4" fill="#0f172a"/><rect x="420" y="40" width="4" height="4" fill="#0f172a"/><rect x="404" y="44" width="4" height="4" fill="#0f172a"/><rect x="420" y="44" width="4" height="4" fill="#0f172a"/><rect x="404" y="48" width="4" height="4" fill="#0f172a"/><rect x="420" y="48" width="4" height="4" fill="#0f172a"/><rect x="404" y="52" width="4" height="4" fill="#0f172a"/><rect x="408" y="52" width="4" height="4" fill="#0f172a"/><rect x="412" y="52" width="4" height="4" fill="#0f172a"/><rect x="416" y="52" width="4" height="4" fill="#0f172a"/><rect x="428" y="36" width="4" height="4" fill="#0f172a"/><rect x="432" y="36" width="4" height="4" fill="#0f172a"/><rect x="436" y="36" width="4" height="4" fill="#0f172a"/><rect x="440" y="36" width="4" height="4" fill="#0f172a"/><rect x="444" y="36" width="4" height="4" fill="#0f172a"/><rect x="440" y="40" width="4" height="4" fill="#0f172a"/><rect x="436" y="44" width="4" height="4" fill="#0f172a"/><rect x="432" y="48" width="4" height="4" fill="#0f172a"/><rect x="428" y="52" width="4" height="4" fill="#0f172a"/><rect x="432" y="52" width="4" height="4" fill="#0f172a"/><rect x="436" y="52" width="4" height="4" fill="#0f172a"/><rect x="440" y="52" width="4" height="4" fill="#0f172a"/><rect x="444" y="52" width="4" height="4" fill="#0f172a"/><rect x="452" y="36" width="4" height="4" fill="#0f172a"/><rect x="456" y="36" width="4" height="4" fill="#0f172a"/><rect x="460" y="36" width="4" height="4" fill="#0f172a"/><rect x="464" y="36" width="4" height="4" fill="#0f172a"/><rect x="468" y="36" width="4" height="4" fill="#0f172a"/><rect x="464" y="40" width="4" height="4" fill="#0f172a"/><rect x="460" y="44" width="4" height="4" fill="#0f172a"/><rect x="456" y="48" width="4" height="4" fill="#0f172a"/><rect x="452" y="52" width="4" height="4" fill="#0f172a"/><rect x="456" y="52" width="4" height="4" fill="#0f172a"/><rect x="460" y="52" width="4" height="4" fill="#0f172a"/><rect x="464" y="52" width="4" height="4" fill="#0f172a"/><rect x="468" y="52" width="4" height="4" fill="#0f172a"/><rect x="480" y="36" width="4" height="4" fill="#0f172a"/><rect x="484" y="36" width="4" height="4" fill="#0f172a"/><rect x="488" y="36" width="4" height="4" fill="#0f172a"/><rect x="476" y="40" width="4" height="4" fill="#0f172a"/><rect x="476" y="44" width="4" height="4" fill="#0f172a"/><rect x="480" y="44" width="4" height="4" fill="#0f172a"/><rect x="484" y="44" width="4" height="4" fill="#0f172a"/><rect x="488" y="44" width="4" height="4" fill="#0f172a"/><rect x="476" y="48" width="4" height="4" fill="#0f172a"/><rect x="492" y="48" width="4" height="4" fill="#0f172a"/><rect x="480" y="52" width="4" height="4" fill="#0f172a"/><rect x="484" y="52" width="4" height="4" fill="#0f172a"/><rect x="488" y="52" width="4" height="4" fill="#0f172a"/><rect x="500" y="36" width="4" height="4" fill="#0f172a"/><rect x="504" y="36" width="4" height="4" fill="#0f172a"/><rect x="508" y="36" width="4" height="4" fill="#0f172a"/><rect x="512" y="36" width="4" height="4" fill="#0f172a"/><rect x="516" y="36" width="4" height="4" fill="#0f172a"/><rect x="512" y="40" width="4" height="4" fill="#0f172a"/><rect x="508" y="44" width="4" height="4" fill="#0f172a"/><rect x="504" y="48" width="4" height="4" fill="#0f172a"/><rect x="504" y="52" width="4" height="4" fill="#0f172a"/>
+
+    <!-- Analog Wall Clock -->
+    <circle cx="640" cy="50" r="26" fill="#e8e1d0" stroke="#1e293b" stroke-width="4"/>
+    <circle cx="640" cy="50" r="2" fill="#0f172a"/>
+    <line x1="640" y1="50" x2="650.0" y2="50.9" stroke="#0f172a" stroke-width="3" stroke-linecap="square"/>
+    <line x1="640" y1="50" x2="653.0" y2="42.5" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+
+    <!-- Bookshelf 1 -->
+    <rect x="614" y="146" width="154" height="8" fill="#523320"/>
+    <rect x="626" y="106" width="16" height="40" fill="#2563eb"/>
+    <rect x="644" y="114" width="14" height="32" fill="#eab308"/>
+    <rect x="660" y="102" width="16" height="44" fill="#16a34a"/>
+    <rect x="684" y="112" width="12" height="34" fill="#ef4444"/>
+    <rect x="698" y="116" width="14" height="30" fill="#38bdf8"/>
+    <rect x="720" y="118" width="28" height="28" fill="#dc2626"/>
+    <rect x="724" y="124" width="20" height="4" fill="#fca5a5" opacity="0.6"/>
+
+    <!-- Bookshelf 2 (trophies) -->
+    <rect x="642" y="206" width="126" height="8" fill="#523320"/>
+    <!-- 3 pixel trophies -->
+    <g fill="#facc15">
+      <rect x="696" y="186" width="14" height="10"/><rect x="700" y="196" width="6" height="6"/><rect x="698" y="202" width="10" height="4"/>
+      <rect x="716" y="186" width="14" height="10"/><rect x="720" y="196" width="6" height="6"/><rect x="718" y="202" width="10" height="4"/>
+      <rect x="736" y="186" width="14" height="10"/><rect x="740" y="196" width="6" height="6"/><rect x="738" y="202" width="10" height="4"/>
+    </g>
+    <rect x="696" y="186" width="14" height="3" fill="#fef08a"/>
+    <rect x="716" y="186" width="14" height="3" fill="#fef08a"/>
+    <rect x="736" y="186" width="14" height="3" fill="#fef08a"/>
+
+    <!-- Sleeping pixel cat -->
+    <g>
+      <rect x="608" y="264" width="44" height="16" fill="#d97706"/>
+      <rect x="644" y="252" width="18" height="16" fill="#f59e0b"/>
+      <rect x="644" y="246" width="6" height="6" fill="#f59e0b"/>
+      <rect x="656" y="246" width="6" height="6" fill="#f59e0b"/>
+      <rect x="594" y="274" width="16" height="6" fill="#b45309"/>
+      <rect x="652" y="260" width="4" height="2" fill="#451a03"/>
+      <text class="sleep-z" x="668" y="238" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#94a3b8">z</text>
+    </g>
+
+    <!-- Potted pixel plant (left) -->
+    <g>
+      <rect x="164" y="246" width="28" height="24" fill="#6d4c3d"/>
+      <rect x="160" y="240" width="36" height="8" fill="#8b634b"/>
+      <rect x="176" y="204" width="4" height="36" fill="#22c55e"/>
+      <rect x="160" y="218" width="16" height="6" fill="#22c55e"/>
+      <rect x="180" y="212" width="16" height="6" fill="#4ade80"/>
+      <rect x="164" y="200" width="12" height="6" fill="#4ade80"/>
+      <rect x="180" y="200" width="12" height="6" fill="#16a34a"/>
+    </g>
+
+    <!-- Lamp glow behind desk -->
+    <polygon points="292,134 336,134 358,214 270,214" fill="url(#lamp-glow)"/>
+
+    <!-- Desk -->
+    <rect x="272" y="214" width="320" height="14" fill="#6e472b"/>
+    <rect x="284" y="228" width="14" height="62" fill="#523320"/>
+    <rect x="564" y="228" width="14" height="62" fill="#523320"/>
+    <rect x="272" y="214" width="320" height="3" fill="#8c5a37"/>
+
+    <!-- Desk Lamp -->
+    <rect x="292" y="122" width="44" height="14" fill="#facc15"/>
+    <rect x="310" y="136" width="6" height="68" fill="#334155"/>
+    <rect x="298" y="204" width="30" height="10" fill="#1e293b"/>
+
+    <!-- Retro Monitor -->
+    <rect x="334" y="90" width="234" height="108" fill="#334155"/>
+    <rect x="340" y="96" width="222" height="96" fill="url(#screen-glow)"/>
+    <rect x="438" y="198" width="26" height="16" fill="#475569"/>
+    <rect x="418" y="210" width="66" height="4" fill="#64748b"/>
+    <!-- Terminal Header dots -->
+    <rect x="348" y="100" width="206" height="1" fill="#334155"/>
+    <text x="348" y="114" font-family="'Courier New', Consolas, monospace" font-size="9.2" fill="#c7d2e4">SubRadar: chore(release): v1.0.2…</text>
+    <text x="348" y="127" font-family="'Courier New', Consolas, monospace" font-size="9.2" fill="#c7d2e4">STOA: fix(mobile): cap Library C…</text>
+    <text x="348" y="140" font-family="'Courier New', Consolas, monospace" font-size="9.2" fill="#c7d2e4">STOA: perf: enable API gzip comp…</text>
+    <text x="348" y="153" font-family="'Courier New', Consolas, monospace" font-size="9.2" fill="#c7d2e4">SubRadar: chore(release): bump v…</text>
+    <text x="348" y="166" font-family="'Courier New', Consolas, monospace" font-size="9.2" fill="#4ade80">$ git log --oneline</text>
+    <text x="348" y="179" font-family="'Courier New', Consolas, monospace" font-size="9.2" fill="#c7d2e4">EXIF-Strip: Add Ctrl+V paste, Co…</text>
+    <rect class="cursor" x="348" y="182" width="7" height="8" fill="#4ade80"/>
+
+    <!-- Coffee Mug -->
+    <rect x="526" y="196" width="20" height="18" fill="#f1f5f9"/>
+    <rect x="546" y="200" width="5" height="10" fill="#cbd5e1"/>
+    <rect x="530" y="188" width="2" height="5" fill="#94a3b8" opacity="0.6"/>
+    <rect x="538" y="185" width="2" height="8" fill="#94a3b8" opacity="0.5"/>
+
+    <!-- Office Chair (front silhouette) -->
+    <rect x="412" y="220" width="58" height="14" fill="#334155"/>
+    <rect x="436" y="234" width="10" height="44" fill="#1e293b"/>
+    <rect x="414" y="278" width="54" height="8" fill="#1e293b"/>
+
+    <!-- Subtle footer tag -->
+    <text x="840" y="304" text-anchor="end" font-family="'Courier New', Consolas, monospace" font-size="11" fill="#94a3b8" opacity="0.75">nadzz677 · retro readme</text>
+  </g>
+  <rect x="1" y="1" width="858" height="318" rx="13" fill="none" stroke="#1e2d40" stroke-width="2"/>
+</svg>
