@@ -91,8 +91,8 @@
     <!-- Analog Wall Clock -->
     <circle cx="640" cy="50" r="26" fill="#e8e1d0" stroke="#1e293b" stroke-width="4"/>
     <circle cx="640" cy="50" r="2" fill="#0f172a"/>
-    <line x1="640" y1="50" x2="640.7" y2="40.0" stroke="#0f172a" stroke-width="3" stroke-linecap="square"/>
-    <line x1="640" y1="50" x2="651.1" y2="40.0" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+    <line x1="640" y1="50" x2="641.7" y2="40.2" stroke="#0f172a" stroke-width="3" stroke-linecap="square"/>
+    <line x1="640" y1="50" x2="653.0" y2="57.5" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
 
     <!-- Bookshelf 1 -->
     <rect x="614" y="146" width="154" height="8" fill="#523320"/>
